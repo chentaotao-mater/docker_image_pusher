@@ -1,1 +1,5 @@
 nvcr.io/nvidia/k8s-device-plugin:v0.14.5-ubuntu20.04
+milvusdb/milvus-operator:v1.3.7
+milvusdb/milvus:v2.6.26
+milvusdb/etcd:3.5.25-r1
+minio/minio:RELEASE.2024-12-18T13-15-44Z
